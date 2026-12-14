@@ -1,0 +1,5 @@
+python- explain machine learning simply
+
+gemini api > model > answer
+
+google-genai
