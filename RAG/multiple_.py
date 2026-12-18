@@ -13,3 +13,7 @@ for i in range(0, len(lines),2):
     chunk = " ".join(lines[i:i+2]) #to remove the list  
     chunks.append(chunk)
 
+for chunk in chunks:
+    print("CHUNK:")
+    print(chunk)
+    print()
